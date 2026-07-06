@@ -1,0 +1,23 @@
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  padding: 80px 0;
+}
+
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+h2 {
+  font-weight: bold;
+}
+
+footer {
+  margin-top: 50px;
+}

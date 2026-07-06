@@ -1,0 +1,153 @@
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8f9fa;
+    color:#212529;
+}
+
+/* Section */
+section{
+    padding:90px 0;
+}
+
+/* Navbar */
+
+.navbar{
+    background:#0d6efd !important;
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:15px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#ffd43b !important;
+}
+
+/* Hero */
+
+#hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+}
+
+#hero h1{
+    font-size:60px;
+    font-weight:700;
+}
+
+#hero h3{
+    color:#0d6efd;
+    margin:20px 0;
+}
+
+#hero p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+#hero img{
+    transition:.5s;
+    border-radius:50%;
+}
+
+#hero img:hover{
+    transform:scale(1.05);
+}
+
+/* Buttons */
+
+.btn{
+    border-radius:30px;
+    padding:12px 30px;
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/* About */
+
+#about img{
+    transition:.5s;
+}
+
+#about img:hover{
+    transform:scale(1.03);
+}
+
+#about h3{
+    color:#0d6efd;
+}
+
+#about p{
+    line-height:1.8;
+}
+
+/* Skills */
+
+.progress{
+    border-radius:20px;
+}
+
+.progress-bar{
+    border-radius:20px;
+}
+
+.card{
+    border:none;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+/* Services */
+
+.service-card{
+    transition:.4s;
+    border-radius:15px;
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+/* Projects */
+
+.project-card{
+    overflow:hidden;
+    border-radius:15px;
+}
+
+.project-card img{
+    transition:.5s;
+}
+
+.project-card:hover img{
+    transform:scale(1.08);
+}
